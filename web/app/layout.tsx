@@ -1,4 +1,5 @@
 import "./globals.css";
+import PostHogProvider from "./providers/PostHogProvider";
 
 export const metadata = {
   title: "Compute Trading Intel — Last Myle Engineering",
@@ -10,7 +11,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body>
-        {children}
+        <PostHogProvider>{children}</PostHogProvider>
       </body>
     </html>
   );
