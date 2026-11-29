@@ -5,9 +5,11 @@
 // both sites; the two are separated by the built-in $host property. cross_subdomain_cookie
 // is deliberately left at its default (true) so the cookie lives on .lastmyle.co.
 //
-// Do NOT point api_host at a same-origin path (e.g. "/ingest") here: under the research
-// domain's path-prefix router an absolute path escapes the prefix and the event dies.
-// An absolute cross-origin URL is the only safe shape.
+// api_host is the root-absolute same-origin path "/ingest", which is safe ONLY because the
+// research-domain vhost carries an explicit /ingest handle placed before the final
+// `handle {}` fallback. Without that handle the request would be answered by the fallback
+// with index HTML at status 200 and every event would vanish with no error on either side.
+// (On a *.vercel.app origin that path 404s, which is intended: origin loads stay uncounted.)
 //
 // NEXT_PUBLIC_* values are inlined at build time; the literal below is the same public
 // browser key, used as fallback so no build-environment setup is required. Setting the
@@ -18,7 +20,7 @@ import posthog from "posthog-js";
 
 const POSTHOG_KEY =
   process.env.NEXT_PUBLIC_POSTHOG_KEY || "phc_JVk4cOGt1COzSYGpwpZBjXVZBwGiGkwEmATlSZbEbjA";
-const POSTHOG_HOST = process.env.NEXT_PUBLIC_POSTHOG_HOST || "https://us.i.posthog.com";
+const POSTHOG_HOST = process.env.NEXT_PUBLIC_POSTHOG_HOST || "/ingest";
 
 function PageviewTracker() {
   const pathname = usePathname();
