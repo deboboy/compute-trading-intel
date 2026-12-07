@@ -1,10 +1,101 @@
 [
  {
-  "claim": "Compute Exchange will run the first live two-sided sealed-bid auction for reserved GPU capacity on 2026-12-02 during Nvidia GTC DC: standardized 12-month contracts, each one 8xB200 or 8xB300 bare-metal node in a US data center with 99.5% uptime, delivery 2027-04-01 to 2028-03-31, single clearing price per product, 20% buyer deposit, provider pays 4% of TCV; results may be published only as anonymized aggregates",
-  "source": "Compute Exchange (primary, 2026-11-25) + Blockspace (2026-11-24)",
-  "url": "https://compute.exchange/blogs/how-the-gtc-dc-capacity-auction-works",
+  "claim": "Compute Exchange's inaugural two-sided GPU capacity auction (2026-12-02, six-hour sealed-bid, uniform-price) cleared NVIDIA B200 at $5.00/GPU-hr and B300 at $6.50/GPU-hr for standardized 12-month 8-GPU bare-metal nodes in US data centers, delivery 2027-04-01 to 2028-03-31; 70 entities registered across bids and offers; matched volume and node counts were not disclosed; next auction set for 2027-01-13 with international participation",
+  "source": "Compute Exchange (primary, 2026-12-04)",
+  "url": "https://compute.exchange/blogs/compute-exchange-completes-inaugural-gpu-capacity-auction-at-nvidia-gtc-dc",
   "confidence": "high",
-  "run_date": "2026-11-30"
+  "run_date": "2026-12-07"
+ },
+ {
+  "claim": "The first transaction-based forward print for reserved GPU capacity sits far below spot indices: $5.00 B200 is ~33% under Silicon Data's B200 ($7.49 on 2026-12-02), ~44% under Ornn's ($8.92) and ~21% under Compute Desk's one-year reserved DESKB200 ($6.36); $6.50 B300 is ~25% under Silicon Data ($8.61, 2026-12-06) and ~38% under Ornn ($10.45). Caveats: auction depth unpublished; the 12-month reserved-node contract differs from on-demand index baskets",
+  "source": "Derived from dated prints - Compute Exchange (2026-12-04), Silicon Data (2026-12-06), Ornn (2026-12-02), Compute Desk (2026-12-02)",
+  "url": "https://data.ornn.com/markets",
+  "confidence": "high",
+  "run_date": "2026-12-07"
+ },
+ {
+  "claim": "Index dispersion widened and directions split: the same B200 GPU-hour priced at $8.92 (Ornn), $7.49 (Silicon Data) and $6.36 (Compute Desk) on 2026-12-02 - a $2.56 spread - with 30-day moves of -5.5%, +14.5% and +10.6% respectively; Compute Desk also publishes a second one-year series labelled 'Transaction Equivalent' at $4.48",
+  "source": "One Chip, Three Prices (2026-12-03) + provider index pages",
+  "url": "https://www.wherecapitalmeetscompute.com/research/one-chip-three-prices",
+  "confidence": "high",
+  "run_date": "2026-12-07"
+ },
+ {
+  "claim": "H100 benchmarks re-diverged: Ornn OCPI-H100 settled $2.85/GPU-hr on 2026-12-06 (-13.1% over one month) versus Silicon Data SDH100RT $3.19 (+3.6% 1W, +6.3% 4W) - roughly 12% apart versus the 2-4% gap on 2026-11-29; Ornn H200 $5.92 vs Silicon Data H200 $3.75 remains a ~58% level gap",
+  "source": "Ornn OCPI (primary, settled 2026-12-06) + Silicon Data index (primary, 2026-12-06)",
+  "url": "https://data.ornn.com/markets",
+  "confidence": "high",
+  "run_date": "2026-12-07"
+ },
+ {
+  "claim": "Ornn's executed-trade series softened across the top of the stack while Silicon Data's normalized series rose: Ornn B200 $8.60 (-9.8% 1M), B300 $10.45 (-20.6% 1M), A100 $0.94 (-10.5% 1M) as of 2026-12-06; Silicon Data B200 $7.65 (+6.1% 1W, +12.3% 4W), B300 $8.61 (+9.8% 1W), H100 $3.19, H200 $3.75",
+  "source": "Ornn OCPI (primary) + Silicon Data index (primary, 2026-12-06)",
+  "url": "https://www.silicondata.com/products/silicon-index",
+  "confidence": "high",
+  "run_date": "2026-12-07"
+ },
+ {
+  "claim": "Derivatives no-change, rechecked this run: CFTC product record 62544 (NYMEX Silicon Data H100 Rental Index Futures) still reads 'Approval Pending (90)' with remarks 'NYMEX consented to extend the review period through January 8, 2027'; no volume, open interest or launch date published",
+  "source": "CFTC industry filing 62544 (primary, checked 2026-12-07)",
+  "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizationProducts/62544",
+  "confidence": "high",
+  "run_date": "2026-12-07"
+ },
+ {
+  "claim": "Market-implied timing for the first US listed compute future: '<1% by 2026-12-31' (down 6 points on the week), 56% by 2027-03-31, 67% by 2027-06-30; the contract resolves only on a competitive trade on a CFTC-registered DCM, excluding block or privately negotiated trades, approvals and listings without trades",
+  "source": "Polymarket event page (2026-12-07, 15:00 UTC)",
+  "url": "https://polymarket.com/event/gpu-compute-futures-traded-in-the-us-by/gpu-compute-futures-traded-in-the-us-by-december-31-2026",
+  "confidence": "high",
+  "run_date": "2026-12-07"
+ },
+ {
+  "claim": "Other venue status unchanged: ICE x Ornn (HPR/BKL) have specifications published with no listing date; Architect's American Innovation Exchange compute futures (H100/H200/B200/B300 settling to Compute Desk indexes) remain pending CFTC approval and are currently routed through Bitnomial Exchange; Nodal x Compute Desk still targeted at early 2027",
+  "source": "Totem Asset market map (2026-12-04) + Architect Exchange FAQ",
+  "url": "https://www.totemasset.com/compute-futures",
+  "confidence": "medium",
+  "run_date": "2026-12-07"
+ },
+ {
+  "claim": "CoreWeave secured parent-level capital through 2027: priced a $3.0B equity offering (7M Class A shares plus 43M pre-funded warrants at $60; 50M detachable warrants at a $95 strike) purchased by Jane Street, added ~$650M of Q4 ATM proceeds and >$1.5B in a new customer prepayment, and separately priced a $4.3B delayed-draw term loan at SOFR+300",
+  "source": "CoreWeave press release (primary, 2026-12-07)",
+  "url": "https://coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
+  "confidence": "high",
+  "run_date": "2026-12-07"
+ },
+ {
+  "claim": "Bloomberg analysis cuts the 2027-2030 neocloud capex forecast from $1.27T to $754.8B (~40%), citing data-center financing, permitting and construction constraints - a downward revision to the demand case underpinning compute prices",
+  "source": "Bloomberg via Techmeme (2026-12-07)",
+  "url": "https://daily.rclabs.in/trackers/funding",
+  "confidence": "medium",
+  "run_date": "2026-12-07"
+ },
+ {
+  "claim": "Inference-cloud capital kept flowing: Baseten raised a $3B Series G across two tranches ($26B then $30B valuation; Sands Capital and Altimeter led, with Nvidia and CapitalG among 20+ investors), leasing capacity from 20+ clouds; Nscale pushed its IPO to 2027 (likely March) as it needs $30B+ for an Anthropic data center",
+  "source": "Baseten blog (primary, 2026-12-03) + Bloomberg (2026-12-03)",
+  "url": "https://www.baseten.co/blog/announcing-our-series-g/",
+  "confidence": "high",
+  "run_date": "2026-12-07"
+ },
+ {
+  "claim": "Spot list prices rose again, lifting the top of the neocloud market above hyperscaler on-demand: CoreWeave raised its H100 rate 31% to $8.07/GPU-hr (against AWS us-east-1 $6.88) and its A100 80GB rate from $2.70 to $4.24 effective 2026-12-01; Crusoe, Hyperstack, Modal, Lambda and Nebius also raised on-demand rates in late 2026; Silicon Data's H100 index read $3.21 on 2026-12-03 vs $3.04 on 2026-11-07",
+  "source": "GPUwerk price read (2026-12-03) + Thunder Compute neocloud survey (Dec 2026)",
+  "url": "https://gpuwerk.com/blog/h100-h200-b200-rental-prices/",
+  "confidence": "medium",
+  "run_date": "2026-12-07"
+ },
+ {
+  "claim": "Marketplace floors stayed put while list prices climbed: Vast.ai H100 SXM floor $1.73/GPU-hr (unchanged from 2026-11-16), B200 $9.38, H200 $4.74, A100 80GB $0.87 at 2026-12-07 12:40 UTC - a widening gap between spot marketplaces and contracted neocloud capacity",
+  "source": "GPU Economy price read (2026-12-07)",
+  "url": "https://gpueconomy.com/providers/vast-ai",
+  "confidence": "medium",
+  "run_date": "2026-12-07"
+ },
+ {
+  "claim": "New spot entrant: Featherless.ai launched a beta per-second AMD Instinct MI325X cloud on 2026-12-01 ($2.59/hr single GPU, $2.29/GPU-hr in 8-GPU jobs), following a $20M Series A led by AMD Ventures and Airbus Ventures",
+  "source": "Tech in Asia (2026-12-01)",
+  "url": "https://www.techinasia.com/news/sg-ai-startup-featherless-offers-persecond-amd-gpu-cloud",
+  "confidence": "low",
+  "run_date": "2026-12-07"
  },
  {
   "claim": "CME now publishes a Silicon Data H100 Rental Index futures settlement/term structure (trade date Friday 2026-11-27), backwardated from $3.070/GPU-hr (JAN 27) to $2.830 (DEC 27), but with estimated volume totals 0 and prior-day open-interest totals 0 - reference prices only, not based on market activity; the contract remains unlaunched",
@@ -28,45 +119,10 @@
   "run_date": "2026-11-30"
  },
  {
-  "claim": "Index layer tightened then rotated: Silicon Data SDH100RT $3.08/GPU-hr (2026-11-29, roughly flat on the week) vs Ornn OCPI-H100 $3.13 (Nov 28) / $3.20 (Nov 29) - about 2-4% apart, reversing the ~6.5% gap of 2026-11-22; Ornn OCPI-H200 $7.13 (+18.8% 7-day, +24.9% 30-day); Ornn OCPI-B300 $10.79 (-6.3% 7-day, -17.0% 30-day); OCPI-B200 $9.53 vs Silicon Data B200 ~$7.21 (spread persists)",
-  "source": "Ornn OCPI (primary) + Silicon Data H100 index (primary)",
-  "url": "https://data.ornn.com/markets",
-  "confidence": "high",
-  "run_date": "2026-11-30"
- },
- {
   "claim": "Nvidia tightened the financing-continency wording in its neocloud agreements - described as a clarification, not a change: Nvidia's neocloud commitments take effect only after the neocloud secures financing and its capacity is deployed, operational and accepted by Nvidia; tied to the raised FY2028 revenue-growth outlook of about 75%",
   "source": "Morningstar (2026-11-26), citing Nvidia earnings call (2026-11-17)",
   "url": "https://www.morningstar.com.au/markets/nvidia-turmoil-tests-ais-circular-funding-loop",
   "confidence": "medium",
-  "run_date": "2026-11-30"
- },
- {
-  "claim": "Derivatives no-change: CFTC product records for NYMEX Silicon Data H100 (GPU1) and B200 (GPU2) compute futures still read 'Approval Pending', review extended through 2027-01-08 and conditioned on no other registrant self-certifying, obtaining approval, or listing comparable contracts; no trigger event observed; ICE x Ornn (specs published, no listing date) and Architect's US venue remain unlaunched",
-  "source": "CFTC product record 62544 (primary) + Compute Futures Data regulatory-status page (2026-11-16)",
-  "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizationProducts/62544",
-  "confidence": "high",
-  "run_date": "2026-11-30"
- },
- {
-  "claim": "New venue surfaced: Polymarket US has self-certified CFTC event contracts on compute price indexes - an event contract, distinct from a comparable listed future",
-  "source": "Cosme LLC analysis (Nov 2026), citing CFTC filings",
-  "url": "https://www.cosme.law/insights/the-price-of-compute.pdf",
-  "confidence": "medium",
-  "run_date": "2026-11-30"
- },
- {
-  "claim": "Market-structure reference: arXiv paper 'Markets for Compute and Inference: Structure, Financing, and Risk Transfer' (2026-11-19) tabulates all four exchange compute contracts and notes CME and ICE specs settle on a monthly average of daily index values - the futures analogue of an Asian option, raising manipulation cost - while Architect's AX (Bermuda) quarterly contracts name no reference index and publish no volume",
-  "source": "arXiv 2611.20242 (2026-11-19)",
-  "url": "https://arxiv.org/abs/2611.20242",
-  "confidence": "medium",
-  "run_date": "2026-11-30"
- },
- {
-  "claim": "Spot marketplaces: no material pricing, capacity or consolidation events confirmed in-window; last material spot data point is Vast.ai H100 from $1.73/GPU-hr (median $1.93) as of 2026-11-16; Compute Exchange's auction is designed to standardize the currently fragmented bilateral spot market",
-  "source": "markaicode Vast.ai pricing snapshot (2026-11-16)",
-  "url": "https://markaicode.com/pricing/vast-ai-pricing/",
-  "confidence": "low",
   "run_date": "2026-11-30"
  },
  {
@@ -91,24 +147,10 @@
   "run_date": "2026-11-23"
  },
  {
-  "claim": "Akash (Overclock Labs) unveiled Akash Forwards, a commodity-style forward market for physical-delivery GPU hours (8x B300, H200, RTX Pro 6000) with price fixed at purchase; certified-participant pilot Q1 2027, public launch Q2 2027 - the first on-chain GPU-hour forward order book",
-  "source": "Business Wire / Akash press release (primary, 2026-11-17)",
-  "url": "https://www.businesswire.com/news/home/20261117651222/en/Akash-Unveils-Akash-Forwards-Bringing-Commodity-Style-Forward-Trading-to-AI-Compute",
-  "confidence": "high",
-  "run_date": "2026-11-23"
- },
- {
   "claim": "Compute Desk (the Compute Index, Inc.) raised a $45M seed led by Lightspeed Venture Partners, with Menlo Ventures, Hedosophia, Motive Partners, Crucible, Inovia, Soma, Mythos, Blue Wire, Firesteak and Drysdale participating, to build compute pricing and clearing (Compute Signal data, Compute Trader liquidity, Compute Clear physical settlement)",
   "source": "multiple outlets (2026-11-17/18)",
   "url": "https://theindustryspread.com/compute-desk-raises-seed-to-clear-gpu-risk",
   "confidence": "high",
-  "run_date": "2026-11-23"
- },
- {
-  "claim": "ETF issuers are racing to create funds that track compute-futures contracts on AI costs, positioning for launch ahead of regulatory approval while exchanges await CFTC sign-off",
-  "source": "Bloomberg (2026-11-20)",
-  "url": "https://www.bloomberg.com/news/features/2026-11-20/etf-issuers-race-to-create-funds-to-track-compute-futures-contracts-on-ai-costs",
-  "confidence": "medium",
   "run_date": "2026-11-23"
  },
  {
@@ -126,51 +168,9 @@
   "run_date": "2026-11-23"
  },
  {
-  "claim": "Retained: Anthropic says it will not terminate its ~$41.3B compute agreement with Lambda despite Lambda missing a deadline to secure a Texas data-center lease; Lambda is pursuing up to $4B in private financing ahead of a possible 2027 IPO",
-  "source": "TokenPost (secondary, 2026-11-10/11)",
-  "url": "https://www.tokenpost.com/news/business/53930",
-  "confidence": "medium",
-  "run_date": "2026-11-23"
- },
- {
-  "claim": "Retained: Hyperbolic's $30M Series A1 (2026-11-06) - aggregating 300+ GPU cloud providers via its Forge control plane, with a planned Global Compute Grid adding spot instances, dynamic pricing, market-making and compute-price hedging",
-  "source": "Vertex Holdings (2026-11-06)",
-  "url": "https://vertexholdings.com/news/hyperbolic-raises-us-30-million-to-turn-fragmented-gpu-capacity-into-a-single-market-for-ai-compute/",
-  "confidence": "medium",
-  "run_date": "2026-11-23"
- },
- {
-  "claim": "Retained: SF Compute operates a physically-settled forwards market that has cleared several hundred million dollars of volume and is positioning the GPU hour as loan collateral, acting as an independent servicer that operates but does not own the clusters it sells",
-  "source": "Where Capital Meets Compute (interview, 2026-11)",
-  "url": "https://www.wherecapitalmeetscompute.com/episodes/evan-conrad-sf-compute",
-  "confidence": "medium",
-  "run_date": "2026-11-23"
- },
- {
-  "claim": "Retained: RunPod partners with RUTILEA to expand AI compute capacity in Asia; RUTILEA becomes RunPod's exclusive Japan partner for sourcing and onboarding data-center capacity onto the RunPod platform",
-  "source": "PR Newswire (primary, 2026-11-12)",
-  "url": "https://www.prnewswire.com/news-releases/runpod-and-rutilea-partner-to-expand-ai-compute-in-asia-with-rutilea-as-exclusive-japan-partner-for-data-center-onboarding-302937789.html",
-  "confidence": "high",
-  "run_date": "2026-11-23"
- },
- {
   "claim": "Retained: NYMEX (CME Group) voluntarily consented to a further 60-day CFTC review extension for its Silicon Data H100 (GPU1) and B200 (GPU2) compute futures, moving the decision date to 2027-01-08, conditioned on no other CFTC registrant self-certifying, obtaining approval, or listing a comparable contract; the CFTC RFC (docket CFTC-2026-1850) closed 2026-10-20 with ~108 submissions and no Commission decision announced",
   "source": "CME Group/NYMEX filing to CFTC (primary, 2026-11-04) + Regulations.gov docket",
   "url": "https://www.cftc.gov/filings/documents/2026/orgdcmnymexvolexten261105.pdf",
-  "confidence": "high",
-  "run_date": "2026-11-23"
- },
- {
-  "claim": "Retained: CME/NYMEX filed two compute futures (Silicon Data H100 GPU1, B200 GPU2) with the CFTC on 2026-08-11 (Submission 26-370): 730 GPU-hours per contract, $7.30/tick, 36-month listing cycle, cash-settled, voluntary approval under CEA 5c(c)/Reg 40.3 (not self-certified); CME withdrew its liquidity-provider program filing (26-524) on 2026-11-04",
-  "source": "CME Group press release / SER (primary, 2026-08-11) + Pearlixa analysis (2026-11-19)",
-  "url": "https://www.cmegroup.com/markets/energy/power/compute-futures.html",
-  "confidence": "high",
-  "run_date": "2026-11-23"
- },
- {
-  "claim": "Retained: Architect Financial Technologies acquired a US Designated Contract Market (IMX Health) to launch the American Innovation Exchange, a CFTC-regulated venue for compute and AI-supply-chain futures/options; its compute products (H100/H200/B200/B300, Compute Desk indexes) remain pending approval while FX and metals trade live on Bitnomial's DCM, and offshore AX (Bermuda) lists quarterly H100/H200/B200/B300 futures to Mar 2027",
-  "source": "Architect FAQ (primary) + PR Newswire (2026-05-28) + arXiv 2611.20242",
-  "url": "https://architect.co/exchange/faq/",
   "confidence": "high",
   "run_date": "2026-11-23"
  }
