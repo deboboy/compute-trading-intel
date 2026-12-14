@@ -1,6 +1,8 @@
 [
- {"name": "Silicon Data", "partner_exchange": "CME Group (NYMEX)", "note": "Settlement source for the pending CME/NYMEX H100 (GPU1) and B200 (GPU2) compute futures; $30.5M Series A (Aug 2026)"},
- {"name": "Ornn (OCPI)", "partner_exchange": "ICE", "note": "Volume-weighted, winsorized daily settles from transacted neocloud deals (OCPI-H100/H200/B200); ICE GPU compute futures announced 2026-05-19, still unlaunched"},
- {"name": "Compute Desk", "partner_exchange": "Nodal Exchange / Architect / Kalshi", "note": "Blended daily indexes from exclusive private-transaction coverage; raised $45M seed led by Lightspeed (2026-11-17); Kalshi futures partnership reported 2026-11-18"},
- {"name": "SemiAnalysis", "partner_exchange": null, "note": "Monthly H100 1-yr contract survey index, 100+ participants"}
+ {"name": "Silicon Data", "partner_exchange": "CME Group (NYMEX)", "note": "Settlement source for the pending CME/NYMEX H100 (GPU1) and B200 (GPU2) compute futures; SDH100RT $3.19 on 2026-12-13 (1W 0.0%, 4W +2.9%); $30.5M Series A (Aug 2026) with BofA/Citi participation (Nov 2026)"},
+ {"name": "Ornn (OCPI)", "partner_exchange": "ICE", "note": "Volume-weighted, winsorized daily settles from transacted neocloud deals; OCPI-H100 $2.85 on 2026-12-13 (30D -13.4%) vs Silicon Data $3.19; ICE GPU compute futures announced 2026-05-19, still unlaunched"},
+ {"name": "Compute Desk", "partner_exchange": "PM MTF (EU, live) / Nodal / Architect / Kalshi", "note": "Blended daily indexes from private-transaction coverage; settlement reference for the MiFID II compute futures that began trading 2026-12-03 on PM MTF Ltd (computemarkets.eu); raised $45M seed led by Lightspeed (2026-11-17); Nodal listing targeted early 2027"},
+ {"name": "SemiAnalysis", "partner_exchange": null, "note": "Monthly 1-year contract survey, 100+ participants; recorded the first monthly decline in B300/GB300 one-year contract prices (~-10% Oct->Nov, reported 2026-12-08)"},
+ {"name": "06.ai (non-settling)", "partner_exchange": null, "note": "Daily 16:00 UTC GPU Compute Price Index from 32 posted-price sources; spot, on-demand and 1M-5Y commitments; first fixing 2026-10-26; surveys offers, not transactions - settles nothing"},
+ {"name": "NACCO / TESO (non-settling)", "partner_exchange": null, "note": "TESO Benchmark Index, posted-price retail rental survey published T+1 (H100-SXM US on-demand $6.4289 on 2026-12-13); NACCO also runs Silicon Exchange, a prototype cleared physical-compute venue - not a live regulated exchange"}
 ]
