@@ -1,4 +1,7 @@
 {
+  "engines": {
+    "node": "24.x"
+  },
   "name": "regulatory-burden-dashboard",
   "version": "0.1.0",
   "private": true,
